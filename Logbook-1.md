@@ -32,7 +32,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-The question mark in the declaration indicates that the attribute, in this case, an integer, is a nullable value, meaning that it is not essential for the method to function correctly.
+The question mark in the declaration indicates that the attribute, in this case, an integer, is a nullable value, meaning that specific attribute is not essential for the method to function correctly.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
