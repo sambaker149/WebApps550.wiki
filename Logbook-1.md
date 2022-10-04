@@ -17,12 +17,12 @@ Minification is the process of removing all unnecessary characters from the sour
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
-
+Bootstrap is an open-source framework that can be easily modified according to individual project demands, but at the same time provides consistency throughout each project. Bootstrap has been built using the idea of 'mobile-first', therefore the responsive grid system divides the screen into 12 equal columns and accommodates elements according to the screen size, giving a mobile-friendly front-end, and means the web interface created is compatible across multiple devices. Bootstrap is also compatible across multiple internet browsers. The Bootstrap framework is a collection of CSS and JavaScript files, and features layout creation tools, classes for styling content, ready-made components, and utility classes.
+ 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Building a user registration and login from scratch could entail the risk of errors being made in the code, potentially compromising the security of any web project using this, as well as the details stored within it. ASP.Net already has a membership provider included, which will have been tried and tested to avoid any security breaches etc. 
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
