@@ -41,4 +41,4 @@ The question mark in the declaration indicates that the attribute, in this case,
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+The Model acts as the centre of the web-based application, and represents the core information the application is being used to access and manipulate.
