@@ -27,9 +27,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+The client-side code focuses on the front end, for example how a web application loads on the user's browser. The server-side code focuses on the backend functions, such as the storage of source code and data.
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+A database in a web application can be used for purposes such as storing or retrieving data and processing transactions. Multiple users are able to read and modify the data simultaneously. Databases are searchable and sortable, so data the user needs to access can be found quickly and easily.
