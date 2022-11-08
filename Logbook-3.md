@@ -15,10 +15,16 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Code](https://github.com/sambaker149/RazorMovies)
 
- 
+![Screenshot of Model](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Model.png)
+![Screenshot of Scaffolding](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Scaffold.png)
+![Screenshot of Movie List](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Home.png)
+![Screenshot of Add Movie Page](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Create.png)
+![Screenshot of Movie Details Page](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Details.png)
+![Screenshot of Edit Movie Page](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Edit.png)
+![Screenshot of Delete Movie Page](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/Delete.png)
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
