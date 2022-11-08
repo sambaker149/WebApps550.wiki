@@ -9,10 +9,10 @@ is entered.
 
 [Link to Code](https://github.com/sambaker149/RazorPages/tree/master/RazorPages/Pages)   
 
-![Screenshot 1](https://github.com/sambaker149/RazorPages/blob/master/Input1.png)
-![Screenshot 2](https://github.com/sambaker149/RazorPages/blob/master/Input2.png)
-![Screenshot 3](https://github.com/sambaker149/RazorPages/blob/master/Input3.png)
-![Screenshot 4](https://github.com/sambaker149/RazorPages/blob/master/Input4.png)
+![Input Screenshot 1](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Input1.png)
+![Input Screenshot 2](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Input2.png)
+![Input Screenshot 3](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Input3.png)
+![Input Screenshot 4](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Input4.png)
 
 ## Task 2 (4 marks)
 
@@ -20,8 +20,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 [Link to Code](https://github.com/sambaker149/RazorPages/tree/master/RazorPages/Pages)   
 
-![Screenshot 1](https://github.com/sambaker149/RazorPages/blob/master/Currency1.png)
-![Screenshot 2](https://github.com/sambaker149/RazorPages/blob/master/Currency2.png)
+![Currency Screenshot 1](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Currency1.png)
+![Currency Screenshot 2](https://github.com/sambaker149/RazorPages/blob/master/RazorPages/wwwroot/Screenshots/Currency1.png)
 
 ## Question 3 (2 markS)
 
