@@ -33,7 +33,12 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Link to Code](https://github.com/sambaker149/RazorContoso)
+
+![Sort By Name](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/FilterByName.png)
+![Sort By Enrollment Date](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/FilterByEnrollment.png)
+![Search By Name](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/SearchName.png)
+![Student Statistics](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/EnrollmentsDetails.png)
 
 ## Task 5 (20 marks) – Tutorial Work
 
