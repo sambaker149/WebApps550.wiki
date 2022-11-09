@@ -38,7 +38,7 @@ Provide evidence for the following in the form of screenshots:
 ![Sort By Name](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/FilterByName.png)
 ![Sort By Enrollment Date](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/FilterByEnrollment.png)
 ![Search By Name](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/SearchName.png)
-![Student Statistics](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/EnrollmentsDetails.png)
+![Student Statistics](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/StudentBody.png)
 
 ## Task 5 (20 marks) – Tutorial Work
 
