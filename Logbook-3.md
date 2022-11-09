@@ -64,8 +64,18 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Code](https://github.com/sambaker149/RazorContoso)
+
+![Screenshot of Student Model](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Student%20Model.png)
+![Screenshot of Enrollment Model](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Enrollment%20Model.png)
+![Screenshot of Module Model](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Module%20Model.png)
+![Screenshot of Scaffolding](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Scaffold.png)
+![Screenshot of Database Seeding](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Database%20Initialisation.png)
+![Screenshot of Student List](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Home.png)
+![Screenshot of Add Student Page](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Create.png)
+![Screenshot of Student Details Page](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Details.png)
+![Screenshot of Edit Student Page](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Edit.png)
+![Screenshot of Delete Student Page](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Delete.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
