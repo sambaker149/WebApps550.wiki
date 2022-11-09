@@ -14,7 +14,9 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[Link to Code](https://github.com/sambaker149/RazorContoso)
+
+![Screenshot of Enhanced Details View](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/EnrollmentsDetails.png)
 
 ## Question 3 (4 marks) Overposting
 
