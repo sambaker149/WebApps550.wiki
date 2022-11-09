@@ -16,7 +16,7 @@ their enrolled course details on the one page/view
 
 [Link to Code](https://github.com/sambaker149/RazorContoso)
 
-![Screenshot of Enhanced Details View](https://github.com/sambaker149/RazorMovies/blob/master/wwwroot/Screenshots/EnrollmentsDetails.png)
+![Screenshot of Enhanced Details View](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/EnrollmentsDetails.png)
 
 ## Question 3 (4 marks) Overposting
 
