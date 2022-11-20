@@ -61,5 +61,11 @@ Migrations:
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+[Link to Code](https://github.com/sambaker149/RazorContoso)
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+![Database Dropped](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/drop-database.png)
+![Initial Migration](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/add-migration.png)
+![Data Annotations](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Data%20Annotations.png)
+![Invisible Times](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Student%20listings.png)
+![Client Side Validation](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Client%20side%20validation.png)
+![Drop and Recreate Database](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/drop%20and%20recreate.png)
