@@ -4,7 +4,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+ASP.NET Scaffolding is a code generation framework for ASP.NET Web applications that allows developers to quickly generate views and controllers based on the model present in the application. Using scaffolding, code-free views can be created, saving considerable amounts of time.
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -22,7 +22,9 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
-## Task 4 (20 marks) – Sort, Filter, Paging and Group
+Over-posting is is an attack used on websites that involve some sort of model-binding to a request. It is used to set values on the server that a developer did not expect to be set. These can be prevented using BindAttribute in the methods, or by using [Editable] or [BindNever] in the Models.
+
+## Task 4 (20 marks) – Sort and Filter
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
 
