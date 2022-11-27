@@ -100,7 +100,7 @@ Screenshot your code and working UI where appropriate
 ![Screenshot of Module Model](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/ModuleModel.png)
 ![Screenshot of Scaffolding](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/Controller1.png)
 ![Screenshot of Database Seeding](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/SeededData.png)
-![Screenshot of Student List](https://github.com/sambaker149/RazorContoso/blob/master/wwwroot/Screenshots/Home.png)
+![Screenshot of Student List](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/Index.png)
 ![Screenshot of Add Student Page](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/AddStudent.png)
 ![Screenshot of Student Details Page](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/StudentDetails.png)
 ![Screenshot of Edit Student Page](https://github.com/sambaker149/MvcContoso/blob/master/wwwroot/Screenshots/EditStudent.png)
